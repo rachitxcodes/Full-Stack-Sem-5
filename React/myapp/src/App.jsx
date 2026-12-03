@@ -3,6 +3,11 @@ import Home from './pages/Home'
 import Posts from './pages/Posts'
 import './App.css'
 
+const imageConfig = {
+  componentText: "ABCD",
+  componentImage: "https://picsum.photos/id/237/200/300"
+}
+
 function App() {
   return (
     <BrowserRouter>
@@ -14,7 +19,15 @@ function App() {
         </nav>
 
         <Routes>
-          <Route path="/" element={<Home />} />
+          <Route
+            path="/"
+            element={
+              <Home
+                componentText={imageConfig.componentText}
+                componentImage={imageConfig.componentImage}
+              />
+            }
+          />
           <Route path="/posts" element={<Posts />} />
         </Routes>
 

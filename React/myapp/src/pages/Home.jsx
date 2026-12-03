@@ -1,7 +1,7 @@
-import Button from '../components/Button'
+import { MyComponent1, MyComponent2 } from '../components/ImageCompo'
 
-function Home() {
-  let isLoggedIn = true
+function Home({ componentText, componentImage }) {
+  const isLoggedIn = true
 
   const mydetails = {
     name: "Rachit Dubey",
@@ -21,7 +21,11 @@ function Home() {
         <p>Please log in to see your details.</p>
       )}
 
-      {/* <Button /> */}
+      <MyComponent1
+        text={componentText}
+        image={componentImage}
+      />
+      <MyComponent2 />
     </div>
   )
 }
